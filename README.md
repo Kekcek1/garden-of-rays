@@ -15,8 +15,7 @@
 - поддержка Яндекс Games SDK: `LoadingAPI.ready()`, `GameplayAPI`,
   реклама, лидерборды. Если SDK недоступен (как на GitHub Pages), игра
   работает в локальном режиме и не падает.
-- отдельная концепция новой игры для следующей сессии: [«Тёплый контур»](./NEW_GAME_IDEA_RU.md);
-- англоязычный расширенный бриф: [EMBERSHIFT](./EMBERSHIFT_GAME_PROMPT.md).
+- идеи следующих игр ведутся в `_ideas` (старые брифы удалены как неактуальные).
 
 ## Управление
 
@@ -24,17 +23,10 @@
 - кнопки интерфейса: подсказка, звук, язык, меню;
 - `Esc` — пауза/меню (в браузере).
 
-## Второй прототип
-
-В `echo-station/` лежит «Echo Station» — пиксельный action-roguelite из
-сессии `Astra_Game`. Это отдельный однофайловый прототип: WASD/стрелки,
-Space — рывок, автоматическая стрельба; на телефоне — джойстик и кнопка рывка.
-Он не использует Yandex SDK.
-
 ## Локальный запуск
 
 ```powershell
-cd G:\1_PROJECTS\astra-game-site
+cd G:\games\Яндекс_игры\GardenOfRays
 npx --yes serve .
 ```
 
@@ -44,14 +36,11 @@ npx --yes serve .
 ## Структура
 
 ```text
-astra-game-site/
+GardenOfRays/
 ├── index.html                    # Сад Лучей
 ├── assets/                       # JS, CSS, шрифты и уровни
 ├── tools/extend-levels.mjs       # воспроизводимая генерация ещё 80 уровней
 ├── tools/test-campaign.mjs       # проверка уровня кампании и режима задач
-├── NEW_GAME_IDEA_RU.md           # идея и задание для новой игры
-├── EMBERSHIFT_GAME_PROMPT.md     # расширенный англоязычный бриф новой игры
-├── echo-station/                 # отдельный прототип Echo Station
 ├── .nojekyll           # GitHub Pages: не прогонять через Jekyll
 └── README.md
 ```
@@ -69,8 +58,7 @@ node tools/test-campaign.mjs
 
 ## Публикация на Яндекс Играх
 
-1. Соберите zip из `index.html` и `assets/` (без `echo-station/`, README и
-   `.nojekyll`).
+1. Соберите zip из `index.html` и `assets/` (без README и `.nojekyll`).
 2. Загрузите zip в консоль разработчика Яндекс Игр.
 3. Укажите иконку, обложку и скриншоты из `promo/` исходного проекта
    `garden-of-rays`.
