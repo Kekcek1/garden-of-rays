@@ -26,7 +26,7 @@
 ## Локальный запуск
 
 ```powershell
-cd G:\games\Яндекс_игры\GardenOfRays
+cd G:\games\YandexGames\GardenOfRays
 npx --yes serve .
 ```
 
